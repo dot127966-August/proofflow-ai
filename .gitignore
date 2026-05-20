@@ -10,4 +10,5 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 dev-server*.log
+gcm-diagnose.log
 .DS_Store
