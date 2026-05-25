@@ -2,7 +2,7 @@
 
 ## 0:00 - Hook
 
-Open with: "This is not a chatbot. It is a verifiable AI agent network."
+Open with: "This is not a chatbot. It is a submission prototype for a verifiable AI agent network."
 
 ## 0:20 - Scenario
 
@@ -29,6 +29,9 @@ Point at:
 - verifier signature
 - settlement hash
 
+Say clearly that this current build demonstrates the intended verification UX and
+that live chain and Walrus integrations are the next implementation step.
+
 ## 3:00 - Why it matters
 
 Explain that the system is useful because the full trail is replayable and auditable.
@@ -37,13 +40,12 @@ Explain that the system is useful because the full trail is replayable and audit
 
 Say:
 
-- Agentic Web: multi-agent orchestration
-- Walrus: immutable evidence storage
-- DeepBook: optional execution path
+- Primary track: Agentic Web
+- Walrus: ecosystem integration for immutable evidence storage
+- DeepBook: optional ecosystem integration for execution
 
 ## 4:40 - Close
 
 End with:
 
 "ProofFlow AI makes AI execution trustworthy."
-

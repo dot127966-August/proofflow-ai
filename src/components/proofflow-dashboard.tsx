@@ -9,7 +9,8 @@ type TimelineStatus = "pending" | "active" | "done";
 type Scenario = {
   id: ScenarioId;
   name: string;
-  track: string;
+  primaryTrack: string;
+  integrations: string;
   prompt: string;
   outcome: string;
   badge: string;
@@ -46,7 +47,8 @@ const SCENARIOS: Record<ScenarioId, Scenario> = {
   "arb-scout": {
     id: "arb-scout",
     name: "DeepBook Arb Scout",
-    track: "Agentic Web + Walrus + DeepBook",
+    primaryTrack: "Agentic Web",
+    integrations: "Walrus, DeepBook",
     prompt: "Find a low-risk SUI/USDC spread and prepare the smallest safe route.",
     outcome: "A signed trade plan with a replayable execution trace.",
     badge: "Best demo impact",
@@ -63,7 +65,8 @@ const SCENARIOS: Record<ScenarioId, Scenario> = {
   "audit-trail": {
     id: "audit-trail",
     name: "Audit Trail",
-    track: "Agentic Web + Walrus",
+    primaryTrack: "Agentic Web",
+    integrations: "Walrus",
     prompt: "Verify an agent action log and publish a tamper-proof evidence bundle.",
     outcome: "Signed verdict, immutable audit pack, and reviewer-ready summary.",
     badge: "Strong Walrus story",
@@ -80,7 +83,8 @@ const SCENARIOS: Record<ScenarioId, Scenario> = {
   "grant-triage": {
     id: "grant-triage",
     name: "Grant Triage",
-    track: "Agentic Web",
+    primaryTrack: "Agentic Web",
+    integrations: "Walrus-ready proof layer",
     prompt: "Rank incoming proposals, explain the rationale, and emit a signed recommendation.",
     outcome: "Decision memo plus a retraceable scoring trail.",
     badge: "Strong product thesis",
@@ -116,8 +120,15 @@ const SIGNALS = [
   },
   {
     title: "Why judges will care",
-    copy: "The project maps cleanly to the rubric: real-world application, technical depth, and a crisp story.",
+    copy: "The project can map cleanly to the rubric if the live integrations are completed before final submission.",
   },
+];
+
+const COMPLIANCE_GAPS = [
+  "Replace simulated proof generation with live Sui and Walrus integrations.",
+  "Deploy to Sui testnet or mainnet before shortlist review and Demo Day.",
+  "Prepare package ID and submission assets for judges if any on-chain package is published.",
+  "Disclose any reused code, templates, or simulated components in the final submission.",
 ];
 
 function makeTimeline(scenario: Scenario): TimelineItem[] {
@@ -334,7 +345,11 @@ export function ProofFlowDashboard() {
             </span>
             <span className="phase-chip">
               <strong>track</strong>
-              {scenario.track}
+              {scenario.primaryTrack}
+            </span>
+            <span className="phase-chip">
+              <strong>integrations</strong>
+              {scenario.integrations}
             </span>
             <span className="phase-chip">
               <strong>judge fit</strong>
@@ -357,12 +372,12 @@ export function ProofFlowDashboard() {
               <div className="stat-value">2m</div>
               <div className="stat-copy">Short enough for judges, strong enough to feel real.</div>
             </div>
-            <div className="stat">
-              <div className="stat-label">Deployment</div>
-              <div className="stat-value">TBA</div>
-              <div className="stat-copy">Ready to connect testnet or mainnet before submission.</div>
+              <div className="stat">
+                <div className="stat-label">Deployment</div>
+                <div className="stat-value">TBA</div>
+                <div className="stat-copy">Still needs real testnet or mainnet deployment before submission.</div>
+              </div>
             </div>
-          </div>
         </article>
 
         <aside className="hero-rail">
@@ -375,7 +390,11 @@ export function ProofFlowDashboard() {
             <div className="mission-list">
               <div className="mission-card">
                 <strong>Primary track</strong>
-                <span>{scenario.track}</span>
+                <span>{scenario.primaryTrack}</span>
+              </div>
+              <div className="mission-card">
+                <strong>Ecosystem integrations</strong>
+                <span>{scenario.integrations}</span>
               </div>
               <div className="mission-card">
                 <strong>Expected outcome</strong>
@@ -402,7 +421,9 @@ export function ProofFlowDashboard() {
                   onClick={() => selectScenario(item.id)}
                 >
                   <div className="scenario-title">{item.name}</div>
-                  <div className="scenario-meta">{item.track}</div>
+                  <div className="scenario-meta">
+                    {item.primaryTrack} primary track, {item.integrations} integrations
+                  </div>
                   <div className="chip-row">
                     {item.chips.map((chip) => (
                       <span className="tag" key={chip}>
@@ -414,7 +435,9 @@ export function ProofFlowDashboard() {
               ))}
             </div>
             <p className="mini-note" style={{ marginTop: 14 }}>
-              {isPending ? "Switching scenario..." : "Use one primary track in the final submission."}
+              {isPending
+                ? "Switching scenario..."
+                : "Choose one primary track only. Present Walrus and DeepBook as integrations."}
             </p>
           </div>
         </aside>
@@ -521,7 +544,8 @@ export function ProofFlowDashboard() {
             <h2 className="section-title">Build toward the judging rules, not just the demo</h2>
             <p className="section-desc">
               This mirrors the handbook so the prototype can be turned into a real
-              hackathon submission with minimal rework.
+              hackathon submission with minimal rework, but several compliance items still
+              require live implementation.
             </p>
           </div>
           <div className="checklist-list">
@@ -543,9 +567,9 @@ export function ProofFlowDashboard() {
             <h2 className="section-title">Prototype today, real SDKs tomorrow</h2>
           </div>
           <p className="panel-copy">
-            The current build is a polished demo shell with deterministic proof
+            The current build is a polished submission prototype with deterministic proof
             generation in the browser. The next step is to wire in the live Sui and
-            Walrus SDKs, then swap the simulated route path for a real testnet flow.
+            Walrus SDKs, then swap the simulated route path for a real testnet or mainnet flow.
           </p>
           <div className="mission-list" style={{ marginTop: 18 }}>
             <div className="mission-card">
@@ -564,6 +588,30 @@ export function ProofFlowDashboard() {
         </div>
       </section>
 
+      <section className="container">
+        <div className="card card-pad">
+          <div className="section-head">
+            <div className="section-kicker">Still required</div>
+            <h2 className="section-title">What must change before this becomes a compliant final submission</h2>
+            <p className="section-desc">
+              The current repository is submission-ready in presentation quality, but not
+              yet submission-complete in technical compliance.
+            </p>
+          </div>
+          <div className="checklist-list">
+            {COMPLIANCE_GAPS.map((item) => (
+              <div className="check-item" key={item}>
+                <div className="check-mark">!</div>
+                <div>
+                  <strong>{item}</strong>
+                  <div className="check-copy">This should be completed and reflected in the repo before final judging.</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="container footer-card">
         <div className="section-head">
           <div className="section-kicker">Build note</div>
@@ -572,13 +620,13 @@ export function ProofFlowDashboard() {
         <p className="footer-copy">
           This repo is initialized as a clean, separate Git project so you can keep the
           hackathon work isolated from the existing workspace. The demo is intentionally
-          structured to fit the Overflow rubric: real-world value, technical depth, and a
-          memorable live proof moment.
+          structured to fit the Overflow rubric, but it still needs the live integrations
+          and deployment required for a compliant final submission.
         </p>
         <p className="fine-print">
           Demo mode uses deterministic SHA-256 proof strings in the browser. Replace the
           simulated storage and settlement adapters with live Sui and Walrus integrations
-          before final submission.
+          before final submission, and disclose any simulated behavior honestly in the final demo.
         </p>
       </section>
     </div>
