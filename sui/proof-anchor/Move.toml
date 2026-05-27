@@ -1,0 +1,10 @@
+[package]
+name = "proof_anchor"
+edition = "2024.beta"
+published-at = "0x0"
+
+[dependencies]
+Sui = { local = "D:/openclaw/vendor/sui-framework-testnet/crates/sui-framework/packages/sui-framework" }
+
+[addresses]
+proof_anchor = "0x0"

@@ -1,0 +1,110 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="200" y1="40" x2="1420" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1730"/>
+      <stop offset="1" stop-color="#050A14"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#12203E" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#09111F" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7CF7D4"/>
+      <stop offset="1" stop-color="#79A7FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="980" rx="32" fill="url(#bg)"/>
+  <circle cx="170" cy="180" r="170" fill="#7CF7D4" fill-opacity="0.11"/>
+  <circle cx="1405" cy="150" r="210" fill="#79A7FF" fill-opacity="0.1"/>
+  <circle cx="1180" cy="860" r="220" fill="#FFCB6B" fill-opacity="0.08"/>
+
+  <rect x="56" y="50" width="980" height="300" rx="28" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="92" y="102" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">SUI OVERFLOW 2026 / AGENTIC WEB</text>
+  <text x="92" y="170" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="60" font-weight="700">ProofFlow AI</text>
+  <text x="92" y="232" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="30">一个“可验证执行”的 AI Agent 参赛作品</text>
+  <text x="92" y="280" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="24">不是聊天机器人，而是把 AI 的研究、决策、执行、验证做成完整闭环</text>
+
+  <rect x="92" y="302" width="220" height="18" rx="9" fill="#17304B"/>
+  <rect x="92" y="302" width="180" height="18" rx="9" fill="url(#mint)"/>
+  <text x="330" y="318" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="20">Mission demo progress</text>
+
+  <rect x="1080" y="50" width="464" height="300" rx="28" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="1116" y="104" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="30" font-weight="700">评委第一眼看到什么</text>
+  <rect x="1116" y="132" width="390" height="46" rx="18" fill="#0F1C31" stroke="#7CF7D440"/>
+  <text x="1138" y="161" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="22">Primary track: Agentic Web</text>
+  <rect x="1116" y="192" width="390" height="46" rx="18" fill="#0F1C31" stroke="#79A7FF40"/>
+  <text x="1138" y="221" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="22">Integrations: Walrus, DeepBook</text>
+  <rect x="1116" y="252" width="390" height="58" rx="20" fill="#0F1C31" stroke="#FFCB6B40"/>
+  <text x="1138" y="286" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="22">Current state: submission prototype, not final live deployment</text>
+
+  <text x="72" y="418" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="36" font-weight="700">多 Agent 执行流</text>
+
+  <rect x="56" y="446" width="234" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="88" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">1. Intake</text>
+  <text x="88" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">用户任务输入</text>
+  <text x="88" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">定义目标、风险边界、可执行约束</text>
+
+  <rect x="320" y="446" width="234" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="352" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">2. Research Agent</text>
+  <text x="352" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">研究与取证</text>
+  <text x="352" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">抓数据、拉上下文、记录来源</text>
+
+  <rect x="584" y="446" width="234" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="616" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">3. Strategy Agent</text>
+  <text x="616" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">决策与规划</text>
+  <text x="616" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">给出路径、评估收益、约束风险</text>
+
+  <rect x="848" y="446" width="234" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="880" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">4. Execution Agent</text>
+  <text x="880" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">执行路径</text>
+  <text x="880" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">连接 DeepBook 或输出待执行动作</text>
+
+  <rect x="1112" y="446" width="200" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="1142" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">5. Walrus</text>
+  <text x="1142" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">Proof Seal</text>
+  <text x="1142" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">存证、哈希、不可篡改记录</text>
+
+  <rect x="1340" y="446" width="204" height="160" rx="26" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="1370" y="492" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="22" font-weight="700">6. Verify</text>
+  <text x="1370" y="536" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700">最终验证</text>
+  <text x="1370" y="578" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">重放执行链，确认结果可信</text>
+
+  <path d="M290 526H320" stroke="url(#mint)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M554 526H584" stroke="url(#mint)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M818 526H848" stroke="url(#mint)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1082 526H1112" stroke="url(#mint)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1312 526H1340" stroke="url(#mint)" stroke-width="6" stroke-linecap="round"/>
+
+  <rect x="56" y="654" width="760" height="256" rx="28" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="92" y="704" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="34" font-weight="700">Proof Bundle 面板</text>
+  <text x="92" y="742" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="22">Demo 完成后页面会展示这些可验证输出</text>
+
+  <rect x="92" y="772" width="160" height="86" rx="20" fill="#0F1C31" stroke="#7CF7D430"/>
+  <text x="116" y="808" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="18">Task Hash</text>
+  <text x="116" y="836" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="20">0x....</text>
+
+  <rect x="272" y="772" width="160" height="86" rx="20" fill="#0F1C31" stroke="#79A7FF30"/>
+  <text x="296" y="808" fill="#79A7FF" font-family="Arial, sans-serif" font-size="18">Route Hash</text>
+  <text x="296" y="836" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="20">0x....</text>
+
+  <rect x="452" y="772" width="160" height="86" rx="20" fill="#0F1C31" stroke="#7CF7D430"/>
+  <text x="476" y="808" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="18">Walrus CID</text>
+  <text x="476" y="836" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="20">walrus://...</text>
+
+  <rect x="632" y="772" width="148" height="86" rx="20" fill="#0F1C31" stroke="#FFCB6B30"/>
+  <text x="656" y="808" fill="#FFCB6B" font-family="Arial, sans-serif" font-size="18">Verifier Sig</text>
+  <text x="656" y="836" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="20">sig_...</text>
+
+  <rect x="848" y="654" width="696" height="256" rx="28" fill="url(#panel)" stroke="#8FA6D020" filter="url(#shadow)"/>
+  <text x="884" y="704" fill="#ECF4FF" font-family="Arial, sans-serif" font-size="34" font-weight="700">它的参赛卖点</text>
+  <text x="884" y="756" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="24" font-weight="700">1. 不是聊天机器人，是 AI 可验证执行层</text>
+  <text x="884" y="796" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="24" font-weight="700">2. Walrus 不是装饰，而是核心存证系统</text>
+  <text x="884" y="836" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="24" font-weight="700">3. DeepBook 可以把“建议”推进到“执行”</text>
+  <text x="884" y="876" fill="#7CF7D4" font-family="Arial, sans-serif" font-size="24" font-weight="700">4. 现场 Demo 有明显高潮：Run -> Seal -> Verify</text>
+
+  <text x="56" y="950" fill="#A9BDDB" font-family="Arial, sans-serif" font-size="18">Current repo status: submission prototype. Final compliant submission still needs live Sui/Walrus integration and deployment.</text>
+</svg>

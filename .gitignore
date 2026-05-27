@@ -12,3 +12,9 @@ pnpm-debug.log*
 dev-server*.log
 gcm-diagnose.log
 .DS_Store
+
+.vercel
+*.pid
+start-server.log
+tunnel-url.txt
+sui/**/build/

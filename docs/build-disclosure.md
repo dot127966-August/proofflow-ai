@@ -8,16 +8,26 @@ Implemented now:
 
 - Next.js demo experience
 - scenario-driven mission flow
-- simulated proof bundle generation
+- server-side proof sealing API
+- live Sui testnet reads
+- live Walrus testnet uploads
+- Walrus aggregator readback retry and hash comparison
+- optional Sui testnet canary execution
+- live DeepBook testnet market snapshot reads
+- optional Sui testnet anchor transaction path
+- minimal Move package scaffold for a proof anchor event
+- published proof-anchor package on Sui testnet
+- on-demand replay verification against Walrus and Sui object state
 - replay-oriented UI for demo storytelling
+- explicit disclosure that the current arb pool is `SUI_DBUSDC`, not Circle
+  faucet `USDC`
 
 Not yet implemented in this repository:
 
-- live Sui testnet or mainnet deployment
-- real Walrus storage writes
 - real DeepBook transaction execution
+- Circle faucet `USDC` wired into a matching DeepBook `USDC` settlement route
 - live LLM orchestration and external tool execution
-- on-chain package publishing and package ID
+- production hardening beyond the current public judge-facing deployment
 
 ## Why this disclosure matters
 
@@ -27,10 +37,11 @@ misrepresent simulated or previously completed work as hackathon-complete
 
 ## Required before final submission
 
-- Replace simulated proof generation with actual proof persistence flow
-- Connect to Sui testnet or mainnet
+- Replace simulated execution settlement with actual transaction execution flow
+- Decide whether the canary execution is sufficient for submission or whether it
+  must be upgraded to a real DeepBook order path before final judging
 - Publish or deploy the project in a way that judges can verify
-- Record package ID if an on-chain package is deployed
+- Include the published proof-anchor package ID in final submission materials
 - Update README and demo script so claims match the actual implementation
 
 ## Pre-existing work statement
@@ -39,4 +50,3 @@ At the moment, this repository should be presented as hackathon-period prototype
 work only. If any external templates, boilerplate, or prior components are reused,
 they should be disclosed explicitly in the final submission description and demo
 video.
-

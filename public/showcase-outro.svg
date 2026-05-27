@@ -1,0 +1,23 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#050B15"/>
+  <circle cx="290" cy="760" r="220" fill="url(#a)" fill-opacity="0.55"/>
+  <circle cx="1320" cy="220" r="260" fill="url(#b)" fill-opacity="0.55"/>
+  <rect x="132" y="156" width="1336" height="580" rx="42" fill="rgba(10,18,32,0.84)" stroke="rgba(145,182,255,0.20)"/>
+  <text x="200" y="292" fill="#ECF4FF" font-size="70" font-weight="700" font-family="Bahnschrift, Segoe UI, Arial, sans-serif">Why it matters</text>
+  <text x="200" y="380" fill="#A9BDDB" font-size="30" font-family="Segoe UI, Arial, sans-serif">ProofFlow AI turns AI behavior into evidence instead of output alone.</text>
+  <text x="200" y="448" fill="#A9BDDB" font-size="30" font-family="Segoe UI, Arial, sans-serif">Walrus stores the proof bundle. Sui provides live chain context.</text>
+  <text x="200" y="516" fill="#A9BDDB" font-size="30" font-family="Segoe UI, Arial, sans-serif">Judges get a replayable verification moment, not a trust-me chatbot demo.</text>
+  <rect x="200" y="602" width="520" height="70" rx="35" fill="rgba(124,247,212,0.10)" stroke="rgba(124,247,212,0.30)"/>
+  <text x="238" y="647" fill="#DFFEF4" font-size="28" font-family="Consolas, Segoe UI, monospace">Agentic Web • Walrus • Sui</text>
+  <text x="200" y="792" fill="#ECF4FF" font-size="40" font-family="Bahnschrift, Segoe UI, Arial, sans-serif">ProofFlow AI makes AI execution trustworthy.</text>
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(290 760) rotate(90) scale(220)">
+      <stop stop-color="#7CF7D4"/>
+      <stop offset="1" stop-color="#7CF7D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1320 220) rotate(90) scale(260)">
+      <stop stop-color="#79A7FF"/>
+      <stop offset="1" stop-color="#79A7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

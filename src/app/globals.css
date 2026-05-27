@@ -3,6 +3,9 @@
 }
 
 :root {
+  --font-sans: "Segoe UI", "Aptos", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Bahnschrift", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-mono: "Consolas", "Cascadia Mono", "IBM Plex Mono", monospace;
   --bg: #07111f;
   --bg-soft: #0d1727;
   --surface: rgba(10, 18, 32, 0.82);
@@ -707,6 +710,21 @@ p {
 .footer-copy {
   color: var(--muted);
   line-height: 1.7;
+}
+
+.alert {
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(145, 182, 255, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.alert.error {
+  border-color: rgba(255, 125, 125, 0.22);
+  background: rgba(255, 125, 125, 0.08);
+  color: #ffd7d7;
 }
 
 .fine-print {
